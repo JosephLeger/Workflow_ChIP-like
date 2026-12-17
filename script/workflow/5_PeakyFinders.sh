@@ -252,10 +252,10 @@ echo -e "${COMMAND}" | sed 's@^@   \| @' >> ./0K_REPORT.txt
 WAIT=''
 
 ## HOMER - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-# Set up parameters for SLURM ressources
-TIME='0-01:30:00'; NODE='1'; TASK='1'; CPU='1'; MEM='10g'; QOS='quick'
-
 if [ ${U_arg} == 'HOMER' ]; then
+	# Set up parameters for SLURM ressources
+	TIME='0-01:30:00'; NODE='1'; TASK='1'; CPU='1'; MEM='10g'; QOS='quick'
+
 	# Create Tags output directories
 	mkdir -p HOMER/Tags
 	# Initialize SampleSheet
@@ -345,10 +345,10 @@ if [ ${U_arg} == 'HOMER' ]; then
 	fi
 
 ## MACS2 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-# Set up parameters for SLURM ressources
-TIME='0-00:30:00'; NODE='1'; TASK='1'; CPU='1'; MEM='5g'; QOS='quick'
-
 elif [ ${U_arg} == 'MACS2' ]; then
+	# Set up parameters for SLURM ressources
+	TIME='0-00:30:00'; NODE='1'; TASK='1'; CPU='1'; MEM='5g'; QOS='quick'
+	
 	# Create Tags output directories
 	mkdir -p MACS2/Peaks
 	# Initialize SampleSheet
